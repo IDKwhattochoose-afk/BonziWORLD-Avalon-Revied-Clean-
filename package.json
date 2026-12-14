@@ -1,0 +1,21 @@
+{
+  "name": "bonziworld-fork",
+  "version": "2.0.0",
+  "private": true,
+  "type": "commonjs",
+  "main": "server.cjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.cjs",
+    "build": "node scripts/build-client.cjs"
+  },
+  "dependencies": {
+    "@fortawesome/fontawesome-free": "^7.3.1",
+    "express": "^4.22.3",
+    "https-proxy-agent": "^7.0.6",
+    "socket.io": "^4.8.3",
+    "socket.io-client": "^4.8.3"
+  }
+}
