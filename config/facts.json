@@ -1,0 +1,108 @@
+[
+        [
+                {"type": 1, "anim": "earth_fwd"},
+                {"type": 0, "text": "Did you know that Uranus is 31,518 miles (50,724 km) in diameter?", "say": "Did you know that Yer Anus is 31 thousand 500 and 18 miles in diameter?"},
+                {"type": 1, "anim": "earth_back"},
+                {"type": 1, "anim": "grin_fwd"},
+                {"type": 1, "anim": "grin_back"}
+        ],
+        [
+                {"type": 1, "anim": "earth_fwd"},
+                {"type": 0, "text": "Slaves didn't do anything wrong."},
+                {"type": 0, "text": "That's Plankton's fault."}, 
+                {"type": 1, "anim": "earth_back"},
+                {"type": 1, "anim": "grin_fwd"},
+                {"type": 1, "anim": "grin_back"}
+        ],
+        [
+                {"type": 1, "anim": "earth_fwd"},
+                {"type": 0, "text": "Joseph Judge was too lazy to write facts, so he just wrote 2."},
+                {"type": 0, "text": "That's why you only see the two, same, boring facts."}, 
+                {"type": 0, "text": "Apparently every other site owner felt the same, so they didn't write any facts. Go call them out for being lazy."}, 
+                {"type": 0, "text": "Oh wow, you actually learned something from this feature? PANIC! AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"}, 
+                {"type": 1, "anim": "earth_back"},
+                {"type": 1, "anim": "grin_fwd"},
+                {"type": 0, "text": "Fun fact: there are a total of 14 facts written by Max in the original BonziWORLD Avalon and there are 12 other facts than this in this version of BonziWORLD Avalon. So this is why the owner of BonziWORLD Avalon is not lazy at all."}, 
+                {"type": 1, "anim": "grin_back"}
+        ],
+        [
+                {"type": 1, "anim": "earth_fwd"},
+                {"type": 0, "text": "It is impossible to hum while holding your nose."},
+                {"type": 1, "anim": "earth_back"},
+                {"type": 1, "anim": "grin_fwd"},
+                {"type": 1, "anim": "grin_back"}
+        ],
+        [
+                {"type": 1, "anim": "earth_fwd"},
+                {"type": 0, "text": "Did you know that god hates sinners?"},
+                {"type": 1, "anim": "earth_back"},
+                {"type": 1, "anim": "grin_fwd"},
+                {"type": 1, "anim": "grin_back"}
+        ],
+        [
+                {"type": 1, "anim": "earth_fwd"},
+                {"type": 0, "text": "Did you know Fukushima was Abandoned city and its Frozened to 2011?"},
+                {"type": 1, "anim": "earth_back"},
+                {"type": 1, "anim": "grin_fwd"},
+                {"type": 1, "anim": "grin_back"}
+        ],
+        [
+                {"type": 0, "text": "I know what he did on 03/25/2026", "say": "I no what he did on march twenty fifth twenty twenty six"},
+                {"type": 0, "text": "His infamous attack had became his identity", "say": "His in fah muss ah tack had be came his i den titty"},
+                {"type": 0, "text": "Oh well, some bad things come to a good end", "say": "o well, sum bad things cum two a gud end"},
+                {"type": 0, "text": "Oh wow, you actually learned something from this feature? good."},
+                {"type": 0, "text": "Oh uh, was i outside the fact? sorry."},
+                {"type": 1, "anim": "earth_fwd"},
+                {"type": 0, "text": "Fun fact: the 'cord clonerimo attack on one 'cord server had broke the 'cord's audial encoding so 'cord had to fix d.a.v.e. as soon as possible thus creating the incident of 32,526"},
+                {"type": 1, "anim": "earth_back"}
+        ],
+        [
+                {"type": 1, "anim": "earth_fwd"},
+                {"type": 0, "text": "Windows 8 is worst."},
+                {"type": 1, "anim": "earth_back"},
+                {"type": 1, "anim": "grin_fwd"},
+                {"type": 1, "anim": "grin_back"}
+        ],
+        [
+                {"type": 1, "anim": "earth_fwd"},
+                {"type": 0, "text": "Fune is bad."},
+                {"type": 1, "anim": "earth_back"},
+                {"type": 1, "anim": "grin_fwd"},
+                {"type": 1, "anim": "grin_back"}
+        ],
+        [
+                {"type": 1, "anim": "earth_fwd"},
+                {"type": 0, "text": "Windows 7 is great!"},
+                {"type": 1, "anim": "earth_back"},
+                {"type": 1, "anim": "grin_fwd"},
+                {"type": 1, "anim": "grin_back"}
+        ],
+        [
+                {"type": 1, "anim": "earth_fwd"},
+                {"type": 0, "text": "Sida is GOOD."},
+                {"type": 1, "anim": "earth_back"},
+                {"type": 1, "anim": "grin_fwd"},
+                {"type": 1, "anim": "grin_back"}
+        ],
+        [
+                {"type": 1, "anim": "earth_fwd"},
+                {"type": 0, "text": "WARIO WORLD IS GOOD!"},
+                {"type": 1, "anim": "earth_back"},
+                {"type": 1, "anim": "grin_fwd"},
+                {"type": 1, "anim": "grin_back"}
+        ],
+        [
+                {"type": 1, "anim": "earth_fwd"},
+                {"type": 0, "text": "I'd say a fact right now but you should look at this spinning earth instead."},
+                {"type": 1, "anim": "earth_back"},
+                {"type": 1, "anim": "grin_fwd"},
+                {"type": 1, "anim": "grin_back"}
+        ],
+        [
+                {"type": 1, "anim": "earth_fwd"},
+                {"type": 0, "text": "Did you know that Luca actually revealed his face?"},
+                {"type": 1, "anim": "earth_back"},
+                {"type": 1, "anim": "grin_fwd"},
+                {"type": 1, "anim": "grin_back"}
+        ]
+]
