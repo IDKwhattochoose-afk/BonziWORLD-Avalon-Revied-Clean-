@@ -1,0 +1,198 @@
+<html>
+    <head>
+        <title>BonziWORLD Avalon [Clean]</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+        <meta name="description" content="An online BonziBUDDY and Windows Longhorn build 5112 themed chatroom with loose rules and a growing community! Authentic, Energetic, Reflective, and Open.">
+        <meta name="keywords" content="BonziBUDDY, BonziWORLD, Chat, Windows Vista">
+        <meta name="author" content="Fune is bad">
+        <link rel="icon" href="./favicon.png">
+        <link rel="preload" href="/Tahoma.woff" as="font" crossOrigin="anonymous" type="font/woff">
+        <link rel="stylesheet" href="./style.css">
+        <link rel="stylesheet" href="./fontawesome/css/all.min.css">
+        <link id="theme" rel="stylesheet" href="./themes/5112.css">
+        <script src="./lib/socket.io.js"></script>
+        <script src="./lib/speakClient.js"></script>
+        <script src="./lib/cmenu.js"></script>
+        <script src="./lib/create.js"></script>
+        <script src="./script.js"></script>
+        <script src="./icons/assets/js/pro.min.js" crossorigin="anonymous"></script>
+    </head>
+    <body>
+        <div id="login">
+            <!--Decoration-->
+            <div id="ad_bar">
+                <center>
+                  <img src="./img/ads/alpha_app.png" style="display:block;" id="alphaapp">
+                </center>
+            </div>
+            <!-- <img id="logo_mobile" src="./img/logo_mobile.png"> -->
+
+            <div id="logologinonbg"></div>
+            
+            <!--Login Card-->
+                <div id="loading">BonziWORLD Avalon [Clean] is loading...</div>
+            <div id="login_card">
+                <div id="card_border">
+                    <form id="card_login" action="javascript:">
+                        <input id="nickname" placeholder="Nickname">
+                        <input id="room" placeholder="Room ID (Optional)">
+                        <!--Since it's complex the button is an image-->
+                        <div id="login_button"></div>
+                        <!--HACKY SOLUTION ALERT! Secret submit input to make the form submittable-->
+                        <input type="submit" style="display:none">
+                    </form>
+                </div>
+                <div id="login_error"></div>
+            </div>
+            <!--README and Version-->
+            <div id="readme_block">
+                Welcome to BonziWORLD Avalon [Clean]!
+                <br>The Frutiger BonziWORLD Experience. and it is based on Windows Vista Build 5112.</br>
+                <hr>
+                Read README. It has the rules.</br>
+                <a href="./readme.html" target="_blank">README/HELP</a> &nbsp;
+                <a href="./changelog.html" target="_blank">CHANGELOG</a> &nbsp;
+                <a href="./download-source.tar.gz" download>DOWNLOAD SOURCE CODE</a> &nbsp;
+                <a href="https://bonziworld.net" target="_blank">BonziWORLD.net</a> &nbsp;
+                <a href="https://bonzi.gay" target="_blank">Bonzi.gay</a> &nbsp;
+            </div>
+            <div id="version">Version 2.0</div>
+
+
+            <!--Very hacky method of preloading-->
+            <div id="preload" style="display: none">
+                <img src="./img/desktop_logo.png">
+                <img src="./img/assets/taskbar5112.png">
+                <img src="./img/assets/loginpfp.png">
+                <img src="./img/assets/fiveoneonetwowlp.png">
+                <img src="./img/assets/Winter.jpg">
+                <img src="./img/desktop_bg.png">
+                <img src="./img/agents/plchldclr.png">
+                <img src="./img/agents/brainrotted.png">
+                <img src="./img/bubble_tail_r.png">
+                <img src="./img/bubble_tail_l.png">
+                <img src="./img/bubble_tail_t.png">
+                <img src="./img/bubble_tail_b.png">
+                <img src="./themes/5112startbutton.png">
+                <img src="./themes/login7button.png">
+                <img src="./themes/reflections.png">
+                <img src="./img/agents/zeroeightpope.png">
+                <img src="./img/start.png">
+                <img src="./img/login_button.png">
+                <img src="./img/agents/peedy.png">
+                <img src="./img/misc/explosion.png">
+                <img src="./img/misc/topjej.png"> <!-- fuckune, fuck you for removing top jej, FUCK YOU. -->
+                <img src="./img/agents/purple.png">
+                <img src="./img/agents/clippy.png">
+                <img src="./img/agents/gold.png">
+                <img src="./img/agents/blue.png">
+                <img src="./img/agents/pink.png">
+                <img src="./img/agents/red.png">
+                <img src="./img/agents/black.png">
+                <img src="./img/agents/brown.png">
+                <img src="./img/agents/green.png">
+                <img src="./img/agents/cyan.png">
+                <img src="./img/agents/orange.png">
+                <img src="./img/agents/yellow.png">
+                <img src="./img/agents/white.png">
+                <img src="./img/agents/troll.png">
+                <img src="./img/agents/pope.png">
+                <img src="./img/agents/king.png">
+                <img src="./img/agents/jabba.png">
+                <img src="./img/agents/blessed.png">
+            </div>
+        </div>
+        <div id="content" draggable="false">
+            <div id="bg" draggable="false"></div>
+            <canvas id="bonzicanvas" style="width: 100%; height: 100%; z-index: -20; left: 0; top: 0; position: absolute;"></canvas>
+            <div id="byoutube_cont" aria-live="polite">
+                <div id="byoutube_title">Background YouTube <span id="byoutube_status"></span></div>
+                <iframe id="byoutube_frame" title="Shared YouTube player" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+            </div>
+            <section id="royal_log_panel" aria-label="King and Pope log">
+                <div id="royal_log_title">Kings / Popes</div>
+                <div id="royal_log_body" aria-live="polite"></div>
+            </section>
+            <div id="chatbar_cont">
+                <div id="talkcard" style="display: none;">Debug text. Report to kings and staff.</div>
+                <div id="send_button"><span>send</span></div>
+                <input id="chatbar" placeholder="Enter a message">
+                <div id="tile"></div>
+            </div>
+            <div id="agent_content">
+            </div>
+            <div id="room_info">
+                <big>Do not leak the site's link to Bonzi.gay.</big><br>
+                Room ID - <span id="room_name">???</span><br>
+                This room is <span id="room_priv">???</span><br>
+                Member Count: <span id="room_count">???</span>
+                <span id="room_owner" style="display: none;">You are the owner of this room!</span>
+            </div>
+
+
+            <!--Message Logger-->
+            <div id="logshow" class="icon">
+              <img src="./img/assets/bonzipc2.png">
+              Message Log
+            </div>
+            <br>
+            <div id="settingsUi" class="icon">
+                <img src="./img/assets/bonzipc3.png">
+                Settings
+            </div>
+            <br>
+            <div id="appletsUi" class="icon">
+                <img src="./img/assets/applets.png">
+                Applets
+            </div>
+            <div id="log_cont" style="display:none;">
+                <p id="log_title">BonziLOG™<button class="log_close" id="log_close"></button></p>
+                <div id="log_body">
+                    <p>Welcome to BonziWORLD Avalon [Clean]!</p>
+                </div>
+            </div>
+            <marquee scrollamount="20" style="visibility: none;" id="banner">We are experiencing issues right now...</marquee>
+        </div>
+
+        <!--This includes ALL error types-->
+        <div id="error_page" style="display: none;">
+            <div class="error_message" id="error_disconnect" style="display:none;">
+                <img src="./img/error_disconnect.png"><br>
+                <h1>BonziWORLD Avalon [Clean].html has encountered an error and needs to close.</h1>
+                Nah, but seriously there was an error and you got disconnected from the server. Chances are, your internet just died out for a brief moment or your device went to sleep. Otherwise the server just screwed up.<br><br>
+                You will automatically reconnect. If that doesn't work try to Reload<br><br>
+                If that doesn't work and your internet is okay, then panic. We'll probably be back up Soon™ though.
+                <br><br>
+                The server may probably have restarted. If it crashed, please contact the owner or developers of this server in the Discord Server.
+                <br><br>
+                <a href="/">Reload</a><br><br>
+                Where you encountered this? - <span id="error_room">NONE</span>
+            </div>
+            <div class="error_message" id="error_restart" style="display:none;">
+                <img src="./img/restart.png"><br>
+                <h1>BonziWORLD Avalon [Clean].html is restarting</h1>
+                The owner has restarted BonziWORLD Avalon [Clean]. Please wait patiently. It is possible that this is due to a new update or a bug fix on BonziWORLD Avalon [Clean].<br><br>
+                You will automatically reconnect. If that doesn't work try to Reload<br><br>
+                <a href="/">Reload</a><br><br>
+                Where you encountered this? <span id="error_room">NONE</span>
+            </div>
+            <div class="error_message" id="error_kick" style="display:none;">
+                <img src="./img/error_ban.png"><br>
+                <h1>You have been kicked.</h1>
+                You may have been kicked by a king or a pope by being a dick to them, or if it was a private room, the room owner, to the point that you got kicked.<br><br>
+                <a href="/">Reload</a><br><br>
+                Who kicked you? <span id="error_kicker">???</span><br><br>
+                Where this happened? <span id="error_room">NONE</span>
+            </div>
+            <div class="error_message" id="error_ban" style="display:none;">
+                <img src="./img/error_ban.png"><br>
+                <h1>You have been banned.</h1>
+                This means you probably are racist, sent porn/gore, spamming or flooding or did something illegal.<br>
+                If you didn't break the TAC, then direct message the owner or developers on Discord<br><br>
+                <a href="/">Reload</a><br><br>
+                Who banned you? <span id="banned_by">???</span><br><br>
+                Why you have been banned? <span id="ban_reason">???</span><br><br>
+            </div>
+        </div>
+    </body>
+</html>
